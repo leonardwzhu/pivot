@@ -1,2 +1,2 @@
 // Build time and when each source was last fetched fresh (tools/build_status.py)
-const BUILD={"at":"2026-12-16T09:48Z","mode":"injuries","src":{"stats":"2026-12-16T05:15Z","contracts":"2026-12-16T05:15Z","league":"2026-12-16T05:15Z","schedule":"2026-12-16T05:15Z","recent games":"2026-12-16T05:15Z","teammates":"2026-12-16T05:15Z","FantasyPros":"2026-12-16T05:15Z","ESPN":"2026-12-16T09:48Z","signals":"2026-12-16T05:15Z"}};
+const BUILD={"at":"2026-12-16T17:25Z","mode":"night","src":{"stats":"2026-12-16T05:15Z","contracts":"2026-12-16T05:15Z","league":"2026-12-16T17:25Z","schedule":"2026-12-16T17:25Z","recent games":"2026-12-16T17:25Z","teammates":"2026-12-16T17:25Z","FantasyPros":"2026-12-16T05:15Z","ESPN":"2026-12-16T17:25Z","signals":"2026-12-16T17:25Z"}};
